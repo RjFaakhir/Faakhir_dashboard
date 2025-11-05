@@ -1,0 +1,198 @@
+<style>
+    * {
+    padding: 0;
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+    .service {
+    background: #101010;
+    width: 100%;
+    padding: 100px 0px;
+}
+
+.title h2 {
+    color: white;
+    font-size: 75px;
+    width: 1130px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+    flex-wrap: wrap;
+}
+
+.card {
+    height: 365px;
+    width: 335px;
+    padding: 20px 35px;
+    background: #191919;
+    border-radius: 20px;
+    margin: 15px;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+h5 {
+    color: white;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.pra p {
+    color: #fcfc;
+    font-size: 16px;
+    line-height: 27px;
+    margin-bottom: 25px;
+}
+
+.card .button {
+    /*background-color: red;*/
+    background: linear-gradient(360deg, black, red);
+    color: white;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: bold;
+    padding: 9px 22px;
+    border-radius: 30px;
+    transition: .4s;
+}
+
+.card .button:hover {
+    background-color: transparent;
+    border: 2px solid red;
+    cursor: pointer;
+}
+
+.card i {
+    font-size: 40px;
+    text-align: center;
+    /* background: linear-gradient(90deg, black, red); */
+    color: red;
+}
+.table,
+th,
+tr,
+td {
+    border-collapse: collapse;
+    border: 2px solid red;
+    padding: 4px;
+}
+
+.table {
+    text-align: center;
+    border: 2px solid red;
+}
+
+.td {
+    vertical-align: middle;
+}
+footer {
+    position: relative;
+    width: 100%;
+    height: 150px;
+    background: #101010;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid red;
+}
+
+footer p:nth-child(1) {
+    font-size: larger;
+    color: white;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+footer p:nth-child(2) {
+    color: white;
+    font-size: large;
+    width: 500px;
+    text-align: center;
+    line-height: 26px;
+}
+
+</style>
+<div class="service" id="about">
+        <div class="title">
+            <h2>About Me</h2>
+        </div>
+        <div class="box">
+            <div class="card">
+                <i class="fa-solid fa-bars"></i>
+                <div class="pra">
+                    <p>I am a front-end developer. I can provide clean code and pixel perfect design. I also make the
+                        website more & more interactive with web animations. A responsive design makes your website
+                        accessible to all users, regardless of their devices.</p>
+
+                    <p style="text-align: center;">
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <i class="fa-brands fa-html5"></i>
+                <i class="fa-brands fa-css3-alt"></i>
+                <i class="fa-brands fa-js"></i>
+                <div class="pra">
+                    <p>Graphic Designer</p>
+                    <p>HTML</p>
+                    <P>CSS</P>
+                    <p>Java Script</p>
+                    <p style="text-align: center;">
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-school"></i>
+                <div class="pra">
+                    <table>
+                        <thead>
+                            <tr bgcolor="grey">
+                                <th>Qualifications</th>
+                                <th>Institution</th>
+                                <th>Year Of Completion</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr bgcolor="lightgrey">
+                                <td>Matric</td>
+                                <td>The Trust School</td>
+                                <td>2018-2020</td>
+                            </tr>
+                            <tr bgcolor="lightgrey">
+                                <td>Intermediate</td>
+                                <td>GCU Lahore</td>
+                                <td>2020-2022</td>
+                            </tr>
+                            <tr bgcolor="lightgrey">
+                                <td>Graphic Designing</td>
+                                <td>Zaff Institute Arfa Karim Tower</td>
+                                <td>2023(2-months)</td>
+                            </tr>
+                            <tr bgcolor="lightgrey">
+                                <td>BsCs</td>
+                                <td>University of Lahore</td>
+                                <td>Continue</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+</div>
+    <footer>
+        <p class="end">&copy; 2024 Raja Faakhir Rehman. All rights reserved.</p>
+        <p class="end">Contact: rj.faakhir7@gmail.com</p>
+    </footer>
+    <a href="#" class="top">&#8593;</a>

@@ -1,0 +1,158 @@
+<style>
+  * {
+    padding: 0;
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+
+body {
+  background-color: #000; 
+  width: 100%;
+}
+  .container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #101010;
+  }
+
+  h2, h3 {
+    color: #ff2c2c;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  p.muted {
+    color: #bbb;
+    margin-bottom: 25px;
+  }
+  .projects-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(255, 44, 44, 0.2);
+  }
+
+  .projects-table th,
+  .projects-table td {
+    padding: 14px 18px;
+    text-align: left;
+  }
+
+  .projects-table thead {
+    background-color: #ff2c2c;
+    color: #fff;
+  }
+
+  .projects-table tbody tr {
+    border-bottom: 1px solid #333;
+    transition: background 0.3s ease;
+  }
+
+  .projects-table tbody tr:hover {
+    background-color: rgba(255, 44, 44, 0.15);
+  }
+
+  .projects-table td {
+    color: #ddd;
+  }
+
+  .video-wrap {
+    margin-top: 25px;
+    text-align: center;
+  }
+
+  iframe {
+    border-radius: 8px;
+    border: 2px solid #ff2c2c;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  iframe:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 20px rgba(255, 44, 44, 0.5);
+  }
+  footer {
+    position: relative;
+    width: 100%;
+    height: 150px;
+    background: #101010;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid red;
+}
+
+footer p:nth-child(1) {
+    font-size: larger;
+    color: white;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+footer p:nth-child(2) {
+    color: white;
+    font-size: large;
+    width: 500px;
+    text-align: center;
+    line-height: 26px;
+}
+.end {
+    position: absolute;
+    color: red;
+    bottom: 50px;
+    font-size: 14px;
+}
+</style>
+</style>
+  <main class="container">
+    <section>
+      <h2>My Projects</h2>
+      <p class="muted">A selection of class assignments, personal projects, and demos.</p>
+
+      <table class="projects-table" aria-label="Projects table">
+        <thead>
+          <tr>
+            <th>Project Name</th>
+            <th>Description</th>
+            <th>Technologies</th>
+            <th>Link</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Responsive Slider</td>
+            <td>A background/image slider with responsive layout and navigation.</td>
+            <td>HTML, CSS, JavaScript</td>
+          </tr>
+          <tr>
+            <td>Daily Water Tracker</td>
+            <td>A simple app to track daily water intake with local storage.</td>
+            <td>HTML, CSS, JavaScript</td>
+          </tr>
+          <tr>
+            <td>E-Commerce Layout (UI)</td>
+            <td>Figma redesign and HTML/CSS prototype of product listing and cart pages.</td>
+            <td>Figma, HTML, CSS</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Embedded Demo</h3>
+      <div class="video-wrap">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/7B0wMEgMNZs" title="Project demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+ <footer>
+        <p class="end">&copy; 2024 Raja Faakhir Rehman. All rights reserved.</p>
+        <p class="end">Contact: rj.faakhir7@gmail.com</p>
+    </footer>
+    <a href="#" class="top">&#8593;</a>
+</body>
+</html>
